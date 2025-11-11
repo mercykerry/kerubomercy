@@ -45,5 +45,3 @@ t through daily challenges.*
 
 ---
 
-### 📄 [Download My CV](CV.pdf)
-o this repository and link it here.)
